@@ -1,0 +1,5 @@
+C:/Users/sdulg/unity-projects/Endless Game/.utmp/RelWithDebInfo/1g6k64g3/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/sdulg/unity-projects/Endless Game/.utmp/RelWithDebInfo/1g6k64g3/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/sdulg/unity-projects/Endless Game/.utmp/RelWithDebInfo/1g6k64g3/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/sdulg/unity-projects/Endless Game/.utmp/RelWithDebInfo/1g6k64g3/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/sdulg/unity-projects/Endless Game/.utmp/RelWithDebInfo/1g6k64g3/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
